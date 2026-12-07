@@ -118,3 +118,5 @@ node tests/test_native_extension_lifecycle.js
 
 - In the console window: Press **Ctrl+C**. The launcher coordinates a graceful shutdown across all child processes and closes active job objects.
 - From the desktop spider: Right-click the spider and select **Exit Mortis Spider**, or press **Esc**.
+
+  //test karo bale bale
